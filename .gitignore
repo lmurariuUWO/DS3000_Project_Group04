@@ -8,3 +8,5 @@ data/*
 !data/README.md
 /data/plant_leaf_diseases/
 models/
+mlp_pi_deploy.npz
+cnn_pi_deploy.npz
