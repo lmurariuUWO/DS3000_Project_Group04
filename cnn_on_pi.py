@@ -1,4 +1,4 @@
-"""Run the CNN on a Raspberry Pi using NumPy only, and compare with the laptop."""
+"""Run the CNN on a Raspberry Pi using NumPy only, and compare with the laptop"""
 import os
 import resource
 import time
@@ -11,7 +11,7 @@ X, y, laptop_preds = p["X"], p["y"], p["laptop_preds"]
 
 
 def conv3x3(x, W, b):
-    """3x3 convolution with padding 1. x: (C_in, H, W), W: (C_out, C_in, 3, 3)."""
+    """3x3 convolution with padding 1, x is (C_in, H, W) and W is (C_out, C_in, 3, 3)"""
     c_in, h, w = x.shape
     xp = np.pad(x, ((0, 0), (1, 1), (1, 1)))
     patches = sliding_window_view(xp, (3, 3), axis=(1, 2))          # (C_in, H, W, 3, 3)

@@ -25,17 +25,18 @@ pip install -r requirements.txt
 1. Download the dataset and follow `data/README.md` for placement.
 2. Open `DS3000_Project_Group04.ipynb`.
 3. Kernel $\rightarrow$ Restart & Run All.
-4. The Stage 2 finalist is saved to 'models/stage2_finalist.joblib' and checked by the smoke-test cell at the end. The file is not committed because of its size. Run the notebook to recreate it.
+4. The finalist is saved to `models/stage2_finalist.joblib`, checked by the smoke-test cell, and then loaded for the single test evaluation. The `models/` folder is not committed. Run the notebook to recreate it.
+5. Optional bonus: `mlp_on_pi.py` and `cnn_on_pi.py` run the exported models on a Raspberry Pi with NumPy only (the `.npz` files are created by the notebook).
 
 ## Expected runtime
-About 30 to 35 minutes on a standard laptop CPU for the full notebook. Most of the time goes to the Stage 2 grid searches, especially AdaBoost (about 18 minutes) and XGBoost (about 6 minutes).
+About 50 minutes on a standard laptop CPU for the full notebook. Most of the time goes to the grid searches, especially AdaBoost (about 18 minutes), XGBoost (about 6 minutes) and the CNNs.
 
 ## Project stages
 | Stage | Lab | Content | Commit |
 |---|---|---|---|
 | 1 | Lab 5 (Oct 22) | Data cleaning, EDA, split, baselines (Dummy, LR, SVM, KNN) | `1de973e` (tag `stage1`) |
 | 2 | Lab 8 (Nov 12) | MLP, Random Forest, XGBoost, AdaBoost, hyperparameter tuning on validation, model selection (finalist: Random Forest) | tag `stage2` |
-| 3 | Lab 11 (Dec 3) | CNN, final test evaluation, analysis | TBD |
+| 3 | Lab 11 (Dec 3) | CNN, clustering, PCA, final test evaluation (finalist: CNN, test macro-F1 0.1613), failure and robustness analysis, Raspberry Pi deployment | tag `stage3` |
 
 ## Final commit
 TBD

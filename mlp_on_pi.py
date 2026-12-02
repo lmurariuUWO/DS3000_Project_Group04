@@ -1,4 +1,4 @@
-"""Run the Stage 2 MLP on a Raspberry Pi using NumPy only, and compare with the laptop."""
+"""Run the Stage 2 MLP on a Raspberry Pi using NumPy only, and compare with the laptop"""
 import os
 import resource
 import time
