@@ -39,4 +39,4 @@ About 50 minutes on a standard laptop CPU for the full notebook. Most of the tim
 | 3 | Lab 11 (Dec 3) | CNN, clustering, PCA, final test evaluation (finalist: CNN, test macro-F1 0.1613), failure and robustness analysis, Raspberry Pi deployment | tag `stage3` |
 
 ## Final commit
-TBD
+The final submitted commit is tagged `final` in this repository. Its hash is also submitted with the report.
